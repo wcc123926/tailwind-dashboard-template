@@ -63,7 +63,7 @@ function DashboardCard08() {
       <header className="px-5 py-4 border-b border-gray-100 dark:border-gray-700/60 flex items-center">
         <div>
           <h2 className="font-semibold text-gray-800 dark:text-gray-100">销售趋势</h2>
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">近12个月销售额变化趋势</p>
+          <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">近两年销售额变化趋势</p>
         </div>
       </header>
       <LineChart data={chartData} width={595} height={248} />
